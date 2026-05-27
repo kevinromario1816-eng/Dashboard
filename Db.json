@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Admin",
+      "email": "admin@riwiflow.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Bob Coder",
+      "email": "coder@riwiflow.com",
+      "password": "coder123",
+      "role": "coder"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "User Flow Mapping",
+      "description": "Define the end-to-end journey for the new onboarding experience.",
+      "status": "todo",
+      "userId": 2
+    },
+    {
+      "id": 2,
+      "title": "Auth Refactor",
+      "description": "Migrate legacy JWT flow to OAuth 2.0 for the new provider system.",
+      "status": "todo",
+      "userId": 2
+    },
+    {
+      "id": 3,
+      "title": "API Rate Limiting",
+      "description": "Implement token bucket algorithm to protect public endpoints from abuse.",
+      "status": "in-progress",
+      "userId": 1
+    },
+    {
+      "id": 4,
+      "title": "Onboarding Screens",
+      "description": "High-fidelity mockups for the 4-step welcome wizard in Figma.",
+      "status": "in-progress",
+      "userId": 2
+    },
+    {
+      "id": 5,
+      "title": "Pricing Tier Update",
+      "description": "Final sign-off required for the Enterprise plan structural changes.",
+      "status": "in-review",
+      "userId": 1
+    },
+    {
+      "id": 6,
+      "title": "Privacy Policy v2",
+      "description": "Review GDPR compliance updates for the European expansion.",
+      "status": "in-review",
+      "userId": 2
+    },
+    {
+      "id": 7,
+      "title": "Workspace Setup",
+      "description": "Configured the new Riwiflow cloud environment for the dev team.",
+      "status": "done",
+      "userId": 1
+    },
+    {
+      "id": 8,
+      "title": "Style Guide v1",
+      "description": "Baseline UI tokens and shared components library established.",
+      "status": "done",
+      "userId": 2
+    }
+  ]
+}
